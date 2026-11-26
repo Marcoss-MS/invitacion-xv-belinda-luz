@@ -1,0 +1,1 @@
+Añade tu archivo MP3 a esta misma carpeta y renómbralo exactamente musica.mp3. No se incluye un MP3 vacío: debes colocar tu canción real. Consulta LEEME.txt.

@@ -1,0 +1,43 @@
+INVITACIÓN DIGITAL — XV AÑOS DE BELINDA LUZ
+Versión con música MP3 local y diseño adaptable.
+
+CONTENIDO DE LA CARPETA
+- index.html              Página principal.
+- styles.css              Diseño y estilos responsive.
+- script.js               Música, cuenta regresiva y confirmación WhatsApp.
+- quinceanera-lila.jpg    Imagen artística de la quinceañera.
+- musica.mp3              DEBES COLOCAR AQUÍ TU ARCHIVO DE CANCIÓN.
+
+IMPORTANTE: AÑADIR LA CANCIÓN
+1. Descarga o consigue el archivo de audio que tengas derecho a utilizar.
+2. Coloca el archivo MP3 directamente en esta misma carpeta, al mismo nivel que index.html.
+3. Cámbiale el nombre exactamente a: musica.mp3
+4. No lo pongas dentro de otra carpeta.
+5. Abre index.html y pulsa «Entrar a la invitación». La música comenzará a reproducirse en bucle, sin mostrar controles ni enlaces de descarga.
+
+El proyecto no incluye la canción porque no se ha proporcionado el archivo MP3. El código ya está preparado para reproducirlo desde musica.mp3.
+Los navegadores bloquean la reproducción automática con sonido antes de que la persona interactúe con la página. Por eso, el primer toque en «Entrar a la invitación» inicia la música y abre el contenido. No se puede garantizar autoplay con sonido sin interacción.
+
+PROBAR
+- Extrae el ZIP.
+- Añade musica.mp3 siguiendo las instrucciones.
+- Abre index.html en Chrome, Edge o Firefox.
+- Comprueba que la imagen se vea y que la música suene después de tocar «Entrar a la invitación».
+
+PUBLICAR EN INTERNET
+Sube la carpeta completa a Vercel, Netlify o GitHub Pages. Incluye también musica.mp3 y quinceanera-lila.jpg. Si el hosting impone límites de tamaño, comprime el MP3 a una calidad razonable antes de subirlo.
+
+DATOS INCLUIDOS
+- Quinceañera: Belinda Luz
+- Fecha: viernes 4 de diciembre de 2026
+- Hora: 17:00 (Bolivia, UTC-4)
+- Ubicación: enlace de Google Maps proporcionado
+- Versículo: Proverbios 3:5
+- Padrinos: Yesid Amilcar Lozano Calle y Nora Guadalupe Poma Laura
+- Confirmación: WhatsApp +591 6 315 5199
+
+PERSONALIZACIÓN
+- Fecha: variable EVENT_DATE en script.js.
+- Música: src="musica.mp3" en index.html.
+- Textos, enlaces y nombres: index.html.
+- Colores y presentación: styles.css.

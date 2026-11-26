@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#170b2b">
+  <meta name="description" content="Acompaña a Belinda Luz a celebrar sus XV años el 4 de diciembre de 2026.">
+  <title>XV Años | Belinda Luz</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="starfield" aria-hidden="true"></div>
+  <div class="butterfly butterfly-a" aria-hidden="true">🦋</div>
+  <div class="butterfly butterfly-b" aria-hidden="true">🦋</div>
+  <div class="butterfly butterfly-c" aria-hidden="true">🦋</div>
+  <div class="butterfly butterfly-d" aria-hidden="true">🦋</div>
+
+  <!-- Pantalla inicial: el toque del invitado habilita la reproducción con sonido. -->
+  <section class="welcome-screen" id="welcomeScreen" aria-label="Bienvenida a la invitación">
+    <div class="welcome-panel">
+      <span class="welcome-crown" aria-hidden="true">♕</span>
+      <p class="overline">Una noche mágica · Una nueva etapa</p>
+      <p class="welcome-xv">Mis XV años</p>
+      <h1>Belinda <em>Luz</em></h1>
+      <div class="welcome-divider"><span>✦</span></div>
+      <p class="welcome-message">Con la bendición de Dios y el amor de mi familia, quiero compartir contigo una noche inolvidable.</p>
+      <button class="primary-button enter-button" id="enterInvitation" type="button">Entrar a la invitación <span>→</span></button>
+      <p class="welcome-date">VIERNES · 04 DICIEMBRE · 2026</p>
+      <p class="welcome-audio-note" id="audioStatus">♫ Música de bienvenida incluida</p>
+    </div>
+    <span class="welcome-butterfly wb-one" aria-hidden="true">🦋</span>
+    <span class="welcome-butterfly wb-two" aria-hidden="true">✧</span>
+    <span class="welcome-butterfly wb-three" aria-hidden="true">🦋</span>
+  </section>
+
+  <header class="cover" id="inicio">
+    <div class="cover-frame">
+      <p class="overline">Una noche mágica · Una nueva etapa</p>
+      <div class="crown" aria-hidden="true">♕</div>
+      <p class="cover-pretitle">Mis XV años</p>
+      <h1>Belinda <span>Luz</span></h1>
+      <div class="rule"><i>✦</i></div>
+      <p class="cover-copy">Con la bendición de Dios y el amor de mi familia,<br>quiero compartir contigo una noche inolvidable.</p>
+      <a class="primary-button" href="#invitacion">Descubrir invitación <span>↓</span></a>
+      <p class="cover-date">04 <b>·</b> DICIEMBRE <b>·</b> 2026</p>
+    </div>
+    <div class="cover-glow"></div>
+  </header>
+
+  <main id="invitacion">
+    <section class="intro section-shell">
+      <div class="intro-photo-wrap">
+        <div class="photo-halo"></div>
+        <img class="quince-photo" src="quinceanera-lila.jpg" alt="Ilustración artística de una quinceañera con vestido de gala lila y flores" loading="eager">
+        <span class="photo-caption">Una princesa, mil sueños</span>
+      </div>
+      <div class="intro-text">
+        <p class="eyebrow">Con mucha ilusión</p>
+        <h2>¡Mis quince<br><em>primaveras!</em></h2>
+        <div class="mini-rule">✧</div>
+        <p>Hay momentos en la vida que se vuelven eternos cuando los compartimos con las personas que queremos. Hoy comienza una etapa llena de sueños, esperanzas y nuevas aventuras.</p>
+        <p class="invite-line">Me haría muy feliz que me acompañes a celebrar este día tan especial.</p>
+      </div>
+    </section>
+
+    <section class="verse-section section-shell">
+      <div class="verse-card">
+        <span class="quote-mark">“</span>
+        <p class="eyebrow">Un consejo para el camino</p>
+        <blockquote>«Confía en el Señor con todo tu corazón, y no te apoyes en tu propia prudencia».</blockquote>
+        <p class="verse-ref">PROVERBIOS 3:5</p>
+        <span class="verse-butterfly" aria-hidden="true">🦋</span>
+      </div>
+    </section>
+
+    <section class="countdown-section section-shell">
+      <p class="eyebrow">La cuenta regresiva ha comenzado</p>
+      <h2>Falta poquito para <em>celebrar</em></h2>
+      <div class="countdown" aria-live="polite">
+        <div class="time-card"><strong id="days">00</strong><span>DÍAS</span></div>
+        <div class="time-card"><strong id="hours">00</strong><span>HORAS</span></div>
+        <div class="time-card"><strong id="minutes">00</strong><span>MINUTOS</span></div>
+        <div class="time-card"><strong id="seconds">00</strong><span>SEGUNDOS</span></div>
+      </div>
+      <p class="countdown-message" id="countdownMessage">Cada segundo nos acerca a una noche inolvidable.</p>
+    </section>
+
+    <section class="gallery-section section-shell">
+      <p class="eyebrow">Detalles que hacen magia</p>
+      <h2>Una noche <em>para brillar</em></h2>
+      <div class="gallery-grid">
+        <figure class="gallery-card gallery-main">
+          <img src="quinceanera-lila.jpg" alt="Vestido de quinceañera en tonos violeta y lavanda" loading="lazy">
+          <figcaption>Un sueño vestido de lila</figcaption>
+        </figure>
+        <div class="gallery-note">
+          <span class="gallery-butterfly">🦋</span>
+          <p>Que cada instante esté lleno de luz, alegría y recuerdos hermosos.</p>
+          <span class="gallery-stars">✧　✦　✧</span>
+        </div>
+        <div class="gallery-flower" role="img" aria-label="Decoración floral violeta">✿<span>❀</span>✿</div>
+      </div>
+    </section>
+
+    <section class="event-section section-shell">
+      <p class="eyebrow">Reserva esta fecha</p>
+      <h2>Detalles del <em>evento</em></h2>
+      <div class="event-grid">
+        <article class="event-card">
+          <span class="event-icon">✧</span><p class="eyebrow">CUÁNDO</p>
+          <h3>Viernes</h3><p>4 de diciembre<br>de 2026</p>
+        </article>
+        <article class="event-card">
+          <span class="event-icon">◷</span><p class="eyebrow">HORA</p>
+          <h3>17:00</h3><p>Te esperamos<br>puntualmente</p>
+        </article>
+        <article class="event-card event-place">
+          <span class="event-icon">⌖</span><p class="eyebrow">DÓNDE</p>
+          <h3>El lugar</h3><p>Consulta la ubicación<br>y cómo llegar.</p>
+          <a class="outline-button" href="https://maps.app.goo.gl/BVV72V156zP3NmtR6?g_st=aw" target="_blank" rel="noopener noreferrer">Abrir Google Maps ↗</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="godparents-section section-shell">
+      <p class="eyebrow">Con cariño y gratitud</p>
+      <h2>Mis <em>padrinos</em></h2>
+      <p class="godparents-intro">Gracias por acompañarme y ser parte de este momento tan importante.</p>
+      <div class="godparents-card">
+        <span class="ornament">❧</span>
+        <p>Yesid Amilcar Lozano Calle</p>
+        <div class="heart">♡</div>
+        <p>Nora Guadalupe Poma Laura</p>
+        <span class="ornament bottom-ornament">❧</span>
+      </div>
+    </section>
+
+    <section class="rsvp-section section-shell" id="confirmar">
+      <div class="rsvp-card">
+        <span class="rsvp-icon">✉</span>
+        <p class="eyebrow">Tu presencia es mi mejor regalo</p>
+        <h2>¿Me acompañas?</h2>
+        <p class="rsvp-copy">Confirma tu asistencia para poder esperarte con mucha alegría.</p>
+        <form id="rsvpForm">
+          <label for="guestName">Tu nombre</label>
+          <input id="guestName" name="guestName" type="text" placeholder="Escribe tu nombre" maxlength="60" required>
+          <label for="attendance">¿Podrás acompañarme?</label>
+          <select id="attendance" name="attendance" required>
+            <option value="" disabled selected>Selecciona una opción</option>
+            <option value="Sí, asistiré">¡Sí, allí estaré!</option>
+            <option value="No podré asistir">Lo siento, no podré asistir</option>
+          </select>
+          <button class="primary-button confirm-button" type="submit">Confirmar por WhatsApp <span>↗</span></button>
+        </form>
+        <p class="whatsapp-number">WhatsApp: <a href="https://wa.me/59163155199" target="_blank" rel="noopener noreferrer">+591 6 315 5199</a></p>
+      </div>
+    </section>
+
+    <section class="closing-section section-shell">
+      <div class="closing-flower">✿</div>
+      <p class="eyebrow">Una noche para recordar siempre</p>
+      <h2>¡Te espero<br><em>con el corazón!</em></h2>
+      <p>Gracias por formar parte de mis sueños y por hacer que este día sea aún más especial.</p>
+      <div class="signature">Con cariño, <strong>Belinda Luz</strong></div>
+      <div class="closing-date">04 · 12 · 2026</div>
+    </section>
+  </main>
+
+  <footer>HECHO CON AMOR <span>✦</span> XV AÑOS DE BELINDA LUZ</footer>
+
+  <!-- Archivo de audio local. No hay reproductor ni controles visibles. -->
+  <audio id="eventMusic" src="musica.mp3" preload="auto" loop playsinline></audio>
+  <script src="script.js"></script>
+</body>
+</html>
